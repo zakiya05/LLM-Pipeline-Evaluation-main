@@ -1,0 +1,6 @@
+.env
+train-v2.0.json
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
